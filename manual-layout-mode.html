@@ -109,25 +109,25 @@
     </figure>
 
     <h2 id="open-layout-mode">Opening Layout Mode</h2>
-    <p>Click <span class="manual-ui">Layout</span> in the switch in the editor's toolbar, or press <kbd>⌘</kbd><kbd>L</kbd>. From Table Mode, <kbd>⌘</kbd><kbd>L</kbd> goes to Patchbay Mode instead when neither the studio nor the setup has a floor plan yet, or when the floor plan is popped out into its own window.</p>
+    <p>Click <span class="manual-ui">Layout</span> in the switch in the editor's toolbar, or press <kbd>⌘</kbd><kbd>L</kbd>. <kbd>⌘</kbd><kbd>L</kbd> skips Layout Mode when the setup has no floor plan, or when the floor plan is popped out into its own window. <a href="manual-shortcuts.html#app-and-file">Part 13</a> lists the order.</p>
     <p>To go back to the sheet, click <span class="manual-ui">Table</span>. In Layout Mode, <kbd>⌘</kbd><kbd>L</kbd> goes to Patchbay Mode, and from Patchbay Mode it goes to Table Mode.</p>
 
     <h3>When the room has no layout yet</h3>
-    <p>If neither the studio nor the setup has a floor plan, the app asks for one first, in a dialog called <span class="manual-ui">Room layout needed</span>.</p>
-    <figure class="manual-shot is-dialog">
-      <img src="assets/manual/layout-needed.png" alt="The Room layout needed dialog, with the accepted file formats listed and three buttons: Upload a Room Layout…, Continue with a Blank Sheet, and Cancel." loading="lazy" />
+    <p>If neither the studio nor the setup has a floor plan, Layout Mode shows a card where the plan would be. The pop-out Layout window shows the same card.</p>
+    <figure class="manual-shot">
+      <img src="assets/manual/layout-missing-layout.png" alt="A setup named No layout demo in Layout Mode, in a studio with no room layout. A card in the middle of the canvas reads This studio doesn't have a room layout yet., with two buttons side by side: Upload room layout… and Use a blank sheet. The Layout button in the toolbar switch is selected." loading="lazy" />
+      <figcaption>Layout Mode with no room layout yet.</figcaption>
     </figure>
     <ul>
-      <li><span class="manual-ui">Upload a Room Layout…</span> lets you pick a floor plan file.</li>
-      <li><span class="manual-ui">Continue with a Blank Sheet</span> gives you a plain white page to work on.</li>
-      <li><span class="manual-ui">Cancel</span> stays in Table Mode.</li>
+      <li><span class="manual-ui">Upload room layout…</span> lets you pick a floor plan file. Then the app asks where it belongs, as described below.</li>
+      <li><span class="manual-ui">Use a blank sheet</span> gives this setup a plain white page to work on.</li>
     </ul>
-    <p>After you pick a file, the app asks where it belongs:</p>
+    <p>After you pick a file, choose where it belongs:</p>
     <ul>
-      <li><span class="manual-ui">Save to Studio</span> makes it the studio's floor plan. Every setup in that studio uses it, including ones you make later.</li>
-      <li><span class="manual-ui">Just This Setup</span> uses it for this setup only and leaves the studio's floor plan alone. Choose this when one session needs a different plan, such as a stage plot for a live recording.</li>
+      <li><span class="manual-ui">Save to studio</span> makes it the studio's floor plan. Every setup in that studio uses it, including ones you make later.</li>
+      <li><span class="manual-ui">Just this setup</span> uses it for this setup only and leaves the studio's floor plan alone. Choose this when one session needs a different plan, such as a stage plot for a live recording.</li>
     </ul>
-    <p><span class="manual-ui">Back</span> returns to the first question.</p>
+    <p><span class="manual-ui">Back</span> returns to the first two buttons.</p>
 
     <h3>Which files work</h3>
     <p>A floor plan can be a PDF, PNG, JPEG, GIF, WebP, BMP or SVG file. For a PDF with more than one page, only the first page is used.</p>

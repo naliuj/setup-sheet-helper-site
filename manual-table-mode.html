@@ -112,13 +112,41 @@
     </ul>
     <p>If you fill in the same engineer name every time, set <span class="manual-ui">Default engineer name</span> in <span class="manual-ui">Settings → General</span>. Every new setup then starts with it filled in.</p>
 
-    <h3>Session notes</h3>
-    <p>The button with the page icon, just right of the Artist box, opens <span class="manual-ui">Session notes</span>. Use it for anything that applies to the whole session rather than one source: a tuning reference, mic-array spacing, a reminder about the talkback. Click anywhere outside the box to close it.</p>
-    <figure class="manual-shot">
-      <img src="assets/manual/table-session-notes.png" alt="The Session notes box open below the notes button in the header, showing its placeholder text about tuning reference and mic-array spacing, over the top rows of the setup sheet." loading="lazy" />
-      <figcaption>Session notes print under the title of the PDF.</figcaption>
+    <h3 id="session-notes">Session notes</h3>
+    <p>The button with the page icon, just right of the Artist box, opens <span class="manual-ui">Session notes</span>. Use it for anything that applies to the whole session rather than one source: a tuning reference, mic-array spacing, a reminder about the talkback.</p>
+    <p>Click <span class="manual-ui">Done</span>, press <kbd>Esc</kbd>, or click outside the box to close it. The notes are saved when you close it.</p>
+    <figure class="manual-shot is-dialog">
+      <img src="assets/manual/table-session-notes.png" alt="The Session notes dialog over Demo Setup's table. A toolbar runs across the top: Bold, Italic, Strikethrough and Underline, three heading buttons, bulleted, numbered, checklist and quote buttons, Link and Table, with a Templates menu at the right. The notes show a Plan heading, a line with bold, underlined and struck-through text, two checklist items, a quote and a small table." loading="lazy" />
     </figure>
     <p>When a setup has notes, the icon on the button turns the accent color, so you can tell at a glance that there's something to read.</p>
+
+    <h3 id="session-notes-formatting">Formatting session notes</h3>
+    <p>The notes format as you type. Use the toolbar buttons, or these keys:</p>
+    <table class="manual-table">
+      <thead>
+        <tr><th scope="col">Format</th><th scope="col">Toolbar or keys</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Bold</td><td><span class="manual-ui">Bold</span>, <kbd>⌘</kbd><kbd>B</kbd></td></tr>
+        <tr><td>Italic</td><td><span class="manual-ui">Italic</span>, <kbd>⌘</kbd><kbd>I</kbd></td></tr>
+        <tr><td>Underline</td><td><span class="manual-ui">Underline</span>, <kbd>⌘</kbd><kbd>U</kbd></td></tr>
+        <tr><td>Strikethrough</td><td><span class="manual-ui">Strikethrough</span>, <kbd>⌘</kbd><kbd>⇧</kbd><kbd>X</kbd></td></tr>
+        <tr><td>Headings</td><td><span class="manual-ui">Heading 1</span>, <span class="manual-ui">Heading 2</span>, <span class="manual-ui">Heading 3</span></td></tr>
+        <tr><td>Lists</td><td><span class="manual-ui">Bulleted list</span>, <span class="manual-ui">Numbered list</span>, <span class="manual-ui">Checklist</span></td></tr>
+        <tr><td>Quotes</td><td><span class="manual-ui">Quote</span></td></tr>
+        <tr><td>Links</td><td><span class="manual-ui">Link</span>. Links open in your web browser.</td></tr>
+        <tr><td>Tables</td><td><span class="manual-ui">Table</span>. While the cursor is in a table, the toolbar also shows <span class="manual-ui">Add row</span>, <span class="manual-ui">Delete row</span>, <span class="manual-ui">Add column</span>, <span class="manual-ui">Delete column</span> and <span class="manual-ui">Delete table</span></td></tr>
+      </tbody>
+    </table>
+    <p>Markdown you paste into the notes is formatted as you paste it.</p>
+
+    <h3 id="session-notes-templates">Templates</h3>
+    <p>A template is a saved piece of notes you can put in again on any setup. The <span class="manual-ui">Templates</span> menu at the right of the dialog's toolbar lists them.</p>
+    <ul>
+      <li><strong>Insert.</strong> Click a template's name to put its text in at the cursor.</li>
+      <li><strong><span class="manual-ui">Save as template…</span>.</strong> Saves the notes as a template. Type a name and click <span class="manual-ui">Save template</span>. If a template already has that name, the button reads <span class="manual-ui">Replace</span> with that name, and saving replaces it. This option is grayed out while the notes are empty.</li>
+      <li><strong><span class="manual-ui">Manage templates…</span>.</strong> Closes the notes and opens <span class="manual-ui">Settings → Note Templates</span>, where templates are renamed, edited and deleted. <a href="manual-settings.html#note-templates">Part 11</a> covers it.</li>
+    </ul>
 
     <h2 id="adding-sources">Adding sources</h2>
     <p>Each row of the sheet is one source: a mic, a DI, a line input. There are three ways to add one.</p>
@@ -186,6 +214,8 @@
       <dt>Outboard</dt>
       <dd>Starts as one column. Use the <span class="manual-ui">−</span> and <span class="manual-ui">+</span> buttons next to the column count in the toolbar to add more outboard columns, one per piece of gear in the chain. Removing a column takes away the last one and clears it on every row. There's always at least one.</dd>
     </dl>
+    <h3 id="notes-formatting">Formatting a row's notes</h3>
+    <p>Select some text in a row's Notes cell and press <kbd>⌘</kbd><kbd>B</kbd>, <kbd>⌘</kbd><kbd>I</kbd>, <kbd>⌘</kbd><kbd>U</kbd> or <kbd>⌘</kbd><kbd>⇧</kbd><kbd>X</kbd> to make it bold, italic, underlined or struck through. The cell shows the formatted text until you click into it to edit.</p>
     <p>To hide columns you don't use or change their order, open <span class="manual-ui">Columns</span> in the toolbar. <a href="manual-power-features.html">Part 8</a> covers it, along with stereo pairs: the small link icons between rows join two rows into a pair that stays in step.</p>
 
     <h2 id="quick-setups">Quick setups</h2>
