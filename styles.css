@@ -1,7 +1,8 @@
 /* Design tokens copied directly from the app's own src/renderer/src/styles/global.css (dark
    theme); this page intentionally looks like an extension of the app, not a separate "marketing
-   site" aesthetic. Sharp 2px radius, flat borders, hover-changes-border-not-background buttons,
-   and the app's exact color values throughout. */
+   site" aesthetic. The app's corners (--radius for controls and rows, --radius-lg for cards,
+   panels and screenshots, --radius-btn for buttons), its soft tinted buttons, and its exact
+   color values throughout. */
 :root {
   /* Without this, browsers draw every native control in their light theme: a white checkbox, a
      white select dropdown, light scrollbars and a dark caret, all on a dark page. */
@@ -16,8 +17,24 @@
   --color-accent: #3d9bff;
   --color-on-accent: #04203f;
   --color-danger: #ff5d6c;
-  --radius: 2px;
+  --radius: 6px;
+  --radius-lg: 12px;
+  --radius-btn: 8px;
+  --color-shadow: rgba(0, 0, 0, 0.3);
+  /* The app's motion: a 1px lift on hover, a slight shrink while pressed. Off under reduced motion. */
+  --motion-fast: 90ms;
+  --motion-base: 160ms;
+  --ease-out: cubic-bezier(0.2, 0, 0, 1);
+  --motion-press: 0.97;
+  --motion-lift: -2px;
   --max-width: 1120px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --motion-press: 1;
+    --motion-lift: 0px;
+  }
 }
 
 * { box-sizing: border-box; }
@@ -172,39 +189,46 @@ a { color: inherit; }
 
 .dl-github a:hover { color: var(--color-text); }
 
-/* Buttons have the same shape/behavior as the app's .btn / .btn.primary: flat surface with a border,
-   hover swaps the border to accent color rather than lightening the fill; primary variant fills
-   solid accent with the app's --color-on-accent text. */
+/* Buttons have the same shape/behavior as the app's .btn / .btn.primary: a translucent tint with
+   no visible border (it stays 1px of transparent so sizes match), a lighter tint and a 1px lift on
+   hover, and a slight shrink while pressed; primary fills solid accent with the app's
+   --color-on-accent text and a small shadow. */
 .btn {
   display: inline-flex;
   align-items: center;
   padding: 9px 18px;
-  border-radius: var(--radius);
-  border: 1px solid var(--color-border);
-  background: var(--color-surface-alt);
+  border-radius: var(--radius-btn);
+  border: 1px solid transparent;
+  background: color-mix(in srgb, var(--color-text) 8%, transparent);
   color: var(--color-text);
   font-size: 0.9rem;
   font-weight: 600;
   text-decoration: none;
-  transition: border-color 0.15s ease;
+  transition:
+    transform var(--motion-base) var(--ease-out),
+    background-color var(--motion-base) var(--ease-out);
 }
 
-.btn:hover { border-color: var(--color-accent); }
+.btn:hover {
+  background: color-mix(in srgb, var(--color-text) 13%, transparent);
+  transform: translateY(calc(var(--motion-lift) / 2));
+}
+
+.btn:active {
+  transform: scale(var(--motion-press));
+  transition-duration: var(--motion-fast);
+}
 
 .btn-primary {
   background: var(--color-accent);
-  border-color: var(--color-accent);
   color: var(--color-on-accent);
+  box-shadow: 0 1px 2px var(--color-shadow);
 }
 
-.btn-primary:hover { border-color: var(--color-accent); filter: brightness(1.08); }
-
-.btn-ghost {
-  background: transparent;
-}
+.btn-primary:hover { background: color-mix(in srgb, var(--color-accent) 88%, #fff); }
 
 .hero-image img {
-  border-radius: var(--radius);
+  border-radius: var(--radius-lg);
   border: 1px solid var(--color-border);
   cursor: zoom-in;
 }
@@ -249,7 +273,7 @@ a { color: inherit; }
 .feature-card {
   background: var(--color-surface-alt);
   border: 1px solid var(--color-border);
-  border-radius: var(--radius);
+  border-radius: var(--radius-lg);
   padding: 18px;
   transition: border-color 0.15s ease;
 }
@@ -293,7 +317,7 @@ a { color: inherit; }
 .showcase-row.reverse .showcase-copy { order: 1; }
 
 .showcase-image img {
-  border-radius: var(--radius);
+  border-radius: var(--radius-lg);
   border: 1px solid var(--color-border);
   cursor: zoom-in;
 }
@@ -328,7 +352,7 @@ a { color: inherit; }
   padding: 24px;
   background: var(--color-surface-alt);
   border: 1px solid var(--color-border);
-  border-radius: var(--radius);
+  border-radius: var(--radius-lg);
   transition: border-color 0.15s ease;
 }
 
@@ -526,7 +550,7 @@ a { color: inherit; }
 .lightbox img {
   max-width: 100%;
   max-height: 100%;
-  border-radius: var(--radius);
+  border-radius: var(--radius-lg);
   box-shadow: 0 8px 40px rgba(0, 0, 0, 0.5);
   cursor: default;
 }
@@ -666,7 +690,7 @@ input[type='checkbox'] {
   width: 16px;
   height: 16px;
   margin: 0;
-  border-radius: var(--radius);
+  border-radius: 4px;
   border: 1px solid var(--color-border);
   background: var(--color-bg);
   cursor: pointer;
@@ -958,7 +982,7 @@ kbd {
   width: 100%;
   height: auto;
   border: 1px solid var(--color-border);
-  border-radius: var(--radius);
+  border-radius: var(--radius-lg);
   cursor: zoom-in;
 }
 
@@ -1006,7 +1030,7 @@ kbd {
   padding: 14px 16px;
   border: 1px solid var(--color-border);
   border-left: 2px solid var(--color-accent);
-  border-radius: var(--radius);
+  border-radius: var(--radius-lg);
   background: var(--color-surface);
 }
 
@@ -1061,7 +1085,7 @@ kbd {
   color: var(--color-text);
   text-decoration: none;
   border: 1px solid var(--color-border);
-  border-radius: var(--radius);
+  border-radius: var(--radius-lg);
   padding: 10px 14px;
 }
 
@@ -1080,7 +1104,7 @@ kbd {
     position: static;
     max-height: none;
     border: 1px solid var(--color-border);
-    border-radius: var(--radius);
+    border-radius: var(--radius-lg);
     background: var(--color-surface);
     padding: 12px 14px;
   }
