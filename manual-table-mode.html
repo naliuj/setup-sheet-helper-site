@@ -283,7 +283,7 @@
     </ul>
     <p>After a delete, a message such as <span class="manual-ui">Deleted 1 row</span> appears at the bottom of the window for five seconds. Click <span class="manual-ui">Undo</span> on it to bring the rows back.</p>
     <figure class="manual-shot">
-      <img src="assets/manual/table-undo-toast.png" alt="Demo Setup after the Guitar Amp row was deleted. A message at the bottom center reads Deleted 1 row with an Undo link, and the toolbar shows Unsaved changes." loading="lazy" />
+      <img src="assets/manual/table-undo-toast.png" alt="Demo Setup after a row was deleted. A message at the bottom center reads Deleted 1 row with an Undo link." loading="lazy" />
     </figure>
 
     <h2 id="bands">Bands</h2>
@@ -314,13 +314,14 @@
         <tr><td><span class="manual-ui">Remove band…</span></td><td>Removes the band and all its rows after you confirm. You can undo it right after. Shown when the sheet has two or more bands.</td></tr>
       </tbody>
     </table>
+    <p>When you remove bands until one is left, the sheet becomes a normal session with no divider. The first band's name, start time, notes and color stay on the setup. Adding a second band gives them back to the first band.</p>
 
     <h3 id="active-band">The active band</h3>
     <p>The active band is the one new rows go into. Its divider has an accent bar along the left edge. Click the bar, outside its buttons, to make that band active. Clicking into one of its boxes does the same.</p>
     <p>New rows, and the rows of a loaded channel preset, go to the bottom of the active band. Until you pick a band, they go to the band you're showing alone, or else to the last band.</p>
 
     <h3 id="bands-menu">The bands menu</h3>
-    <p>Click the stack icon in the Table Mode toolbar to open the bands menu. It lists every band in order with its start time. A check mark shows the active band.</p>
+    <p>Click <span class="manual-ui">Bands</span> (the stack icon) in the table toolbar to open the bands menu. It lists every band in order with its start time. A check mark shows the active band.</p>
     <ul>
       <li><strong>Pick a band.</strong> Click its name. That band becomes active, and the table scrolls to its divider.</li>
       <li><strong>Reorder.</strong> Drag a band by its grip handle. Its divider and rows move together, every band unfolds, and the change marks are worked out again for the new order.</li>
@@ -388,7 +389,7 @@
 
     <h3>Autosave</h3>
     <p>There's no Save button to remember. The app saves about a second after you stop typing, and at least every five seconds if you keep going. It also saves when you leave the setup or quit. Press <kbd>⌘</kbd><kbd>S</kbd> any time to save right away.</p>
-    <p>The save status sits in the toolbar, just right of the header fields:</p>
+    <p>The save status sits in the top bar, just before the Setup settings button:</p>
     <ul>
       <li><span class="manual-ui">Unsaved changes</span>: you've made a change that hasn't been written yet.</li>
       <li><span class="manual-ui">Saving…</span>: it's being written now.</li>
