@@ -196,36 +196,43 @@
 
     <h2 id="keybinds">Keybinds</h2>
     <figure class="manual-shot">
-      <img src="assets/manual/settings-keybinds.png" alt="Settings, Keybinds section: a Keyboard map of the Mac keyboard at the top, with the keys that have a shortcut highlighted in blue. Below it, actions grouped under App, File and Edit, each with its shortcut on a button and a Reset button, such as App Settings with Command comma and Save Setup with Command S. The File group ends with Toggle Patchbay Mode, set to Not set."" loading="lazy" />
+      <img src="assets/manual/settings-keybinds.png" alt="Settings, Keybinds section: a Search actions box, a keyboard button, the filters Changed 0, Conflicts 0 and Not set 3, and the Keyboard map and Reset all to defaults buttons. Below is a table with Action, Shortcut, Active in and Source columns, grouped under App, File and Edit. App Settings… is ⌘, and the File group lists Save Setup ⌘S through Next Mode (Table, Layout, Patchbay) ⌘L, Table Mode ⌘1, Layout Mode ⌘2, Patchbay Mode ⌘3, and Toggle Patchbay Mode, which is Not set. Every row is active Everywhere, with Default as its source." loading="lazy" />
     </figure>
-    <h3>Keyboard map</h3>
-    <p>The keyboard map above the list shows which keys have a shortcut. A highlighted key has at least one.</p>
-    <figure class="manual-shot">
-      <img src="assets/manual/settings-keyboard-map.png" alt="The Keyboard map with Command turned on, so only the keys used in Command shortcuts are highlighted. The E key has focus, and the line under the map reads E: Eraser (Markup)." loading="lazy" />
-    </figure>
+    <p>Every keyboard shortcut in the app is in one table, grouped by category: <span class="manual-ui">App</span>, <span class="manual-ui">File</span>, <span class="manual-ui">Edit</span>, <span class="manual-ui">Table</span>, <span class="manual-ui">Layout</span>, <span class="manual-ui">Patchbay</span> and <span class="manual-ui">Markup</span>. Each row shows the action, its shortcut, where it works (<span class="manual-ui">Active in</span>) and whether it's the default (<span class="manual-ui">Source</span>). For the full list of defaults, see <a href="manual-shortcuts.html">Part 13</a>.</p>
+    <h3>Finding an action</h3>
     <ul>
-      <li><strong>Modifier keys.</strong> Click <kbd>⌘</kbd>, <kbd>⇧</kbd> or <kbd>⌥</kbd> on the map to show only the shortcuts that use it. Click it again to turn the filter off.</li>
-      <li><strong>Hovering or focusing a key.</strong> Point at a key, or move to it with <kbd>Tab</kbd>, to read the actions on it under the map. Click a key to jump to its first action in the list.</li>
+      <li><strong>Search actions.</strong> Type part of an action's name in the <span class="manual-ui">Search actions</span> box.</li>
+      <li><strong>Search by key.</strong> Click the keyboard button beside the search box, then press the keys. The table shows the actions that use them. Press <kbd>Esc</kbd> to cancel, or click the shortcut shown to clear the search.</li>
+      <li><strong>Filters.</strong> <span class="manual-ui">Changed</span>, <span class="manual-ui">Conflicts</span> and <span class="manual-ui">Not set</span> show only the matching rows, with a count beside each. Click a filter again to turn it off.</li>
+      <li><strong>Sorting.</strong> Click a column heading to sort by it. Click again to reverse the order, and a third time to return to the grouped order.</li>
     </ul>
-
-    <p>Every keyboard shortcut in the app can be changed here. Actions are grouped as <span class="manual-ui">App</span>, <span class="manual-ui">File</span>, <span class="manual-ui">Edit</span>, <span class="manual-ui">Table</span>, <span class="manual-ui">Layout</span>, <span class="manual-ui">Patchbay</span> and <span class="manual-ui">Markup</span>. For the full list of defaults, see <a href="manual-shortcuts.html">Part 13</a>.</p>
-
     <h3>Changing a shortcut</h3>
     <ol class="manual-steps">
       <li>
-        <p><strong>Click the shortcut.</strong> Click the button showing the action's current shortcut. It changes to <span class="manual-ui">Press a key…</span>.</p>
+        <p><strong>Click the shortcut.</strong> Click the shortcut in its row. It changes to <span class="manual-ui">Type shortcut</span>. To use the menu instead, right-click the row, or select the shortcut and press <kbd>Shift</kbd><kbd>F10</kbd>, then choose <span class="manual-ui">Change Shortcut…</span>.</p>
       </li>
       <li>
         <p><strong>Press the new keys.</strong> Hold the modifier keys and press the key, for example <kbd>⌘</kbd><kbd>⇧</kbd><kbd>P</kbd>. The new shortcut is saved straight away.</p>
       </li>
     </ol>
-    <p>To back out without changing anything, press <kbd>Esc</kbd> while it says <span class="manual-ui">Press a key…</span>, or click somewhere else.</p>
+    <p>To back out without changing anything, press <kbd>Esc</kbd>. While a shortcut is being recorded, a <span class="manual-ui">Remove shortcut</span> link appears under its row.</p>
     <ul>
-      <li><strong>Modifier keys.</strong> Most shortcuts need at least one modifier (<kbd>⌘</kbd>, <kbd>⇧</kbd> or <kbd>⌥</kbd>) so they can't clash with typing. If you press a bare key, the app explains why it wasn't accepted. A few actions are meant to be a single key and accept one: <span class="manual-ui">Clear Selection</span> (<kbd>Esc</kbd>), the Delete actions for blocks and cables (<kbd>Delete</kbd>), and the Markup tool letters.</li>
-      <li><strong>Reset.</strong> Each action has its own <span class="manual-ui">Reset</span> button, which puts back its default. It's grayed out until you've changed that shortcut.</li>
-      <li><strong>Conflicts.</strong> If two actions that can fire in the same place share a shortcut, both show a warning reading <span class="manual-ui">Also used by</span> followed by the other action's name. Change one of them to clear it.</li>
-      <li><strong>Reset all to defaults.</strong> The button at the bottom puts every shortcut back the way it shipped.</li>
-      <li><strong>Not set.</strong> Some actions have no shortcut to begin with, such as <span class="manual-ui">Toggle Patchbay Mode</span> in the File group, and <span class="manual-ui">Toggle Snapping</span> and <span class="manual-ui">Show/Hide Markup</span> in the Layout group. Their button reads <span class="manual-ui">Not set</span>. Click it to give the action a shortcut.</li>
+      <li><strong>Modifier keys.</strong> Most shortcuts need at least one modifier (<kbd>⌘</kbd>, <kbd>⇧</kbd> or <kbd>⌥</kbd>) so they can't clash with typing. If you press a bare key, the row explains why it wasn't accepted. A few actions are meant to be a single key and accept one: <span class="manual-ui">Clear Selection</span> (<kbd>Esc</kbd>), the Delete actions for blocks and cables (<kbd>Delete</kbd>), and the Markup tool letters.</li>
+      <li><strong>Reset.</strong> A changed row has a reset button at its right end. The right-click menu has <span class="manual-ui">Reset to</span> followed by the default shortcut.</li>
+      <li><strong>Right-click menu.</strong> <span class="manual-ui">Change Shortcut…</span>, <span class="manual-ui">Remove Shortcut</span>, <span class="manual-ui">Reset to</span> and <span class="manual-ui">Show Same Shortcut</span>, which filters the table to every action with that shortcut.</li>
+      <li><strong>Conflicts.</strong> If two actions that can fire in the same place share a shortcut, both rows show a warning reading <span class="manual-ui">Also used by</span> followed by the other action's name. Change one of them to clear it.</li>
+      <li><strong>Reset all to defaults.</strong> The button at the end of the toolbar puts every shortcut back the way it shipped.</li>
+      <li><strong>Not set.</strong> Some actions have no shortcut to begin with, such as <span class="manual-ui">Toggle Patchbay Mode</span> in the File group, and <span class="manual-ui">Toggle Snapping</span> and <span class="manual-ui">Show/Hide Markup</span> in the Layout group. Their shortcut reads <span class="manual-ui">Not set</span>. Click it to give the action a shortcut.</li>
+    </ul>
+
+    <h3>Keyboard map</h3>
+    <p>Click <span class="manual-ui">Keyboard map</span> in the toolbar to open a map of the Mac keyboard in a popover. Keys that have a shortcut are highlighted. Press <kbd>Esc</kbd> or click the button again to close it.</p>
+    <figure class="manual-shot">
+      <img src="assets/manual/settings-keyboard-map.png" alt="The Keyboard map popover open below the Keyboard map button, over the Keybinds table. Command is turned on, so the keys used in Command shortcuts are highlighted in blue, including 1, 2, 3, E, S, D, G, L, Z, B, N, the comma and Delete. The line under the map reads Turn on ⌘, ⇧ or ⌥ to see shortcuts that use them. Click a key to search for it." loading="lazy" />
+    </figure>
+    <ul>
+      <li><strong>Modifier keys.</strong> Click <kbd>⌘</kbd>, <kbd>⇧</kbd> or <kbd>⌥</kbd> on the map to show only the shortcuts that use it. Click it again to turn the filter off.</li>
+      <li><strong>Hovering or focusing a key.</strong> Point at a key, or move to it with <kbd>Tab</kbd>, to read the actions on it under the map. Click a key to search the table for its shortcut.</li>
     </ul>
 
     <h3>The Markup group</h3>
@@ -262,12 +269,12 @@
     <p>Templates are saved in the app, not in a setup, so every setup can use them.</p>
     <h2 id="pdf-layout">PDF Layout</h2>
     <figure class="manual-shot">
-      <img src="assets/manual/settings-pdf-layout.png" alt="Settings, PDF Layout section: Table grid lines set to Full grid (every cell), Zebra striping and Shaded header row switches turned off, an Accent color swatch, and Session date format set to MM/DD/YYYY." loading="lazy" />
+      <img src="assets/manual/settings-pdf-layout.png" alt="Settings, PDF Layout section: Table grid lines set to Full grid (every cell), the Zebra striping switch turned on and the Shaded header row switch turned off, an Accent color swatch with no color chosen, and Session date format set to MM/DD/YYYY." loading="lazy" />
     </figure>
     <p>These settings style the setup sheet table on every PDF you export. Set them once and every export uses them. <a href="manual-exporting.html#pdf-style">Part 3</a> shows how they look.</p>
     <ul>
       <li><strong><span class="manual-ui">Table grid lines</span>.</strong> <span class="manual-ui">None (header underline only)</span>, <span class="manual-ui">Full grid (every cell)</span>, <span class="manual-ui">Row lines only</span> or <span class="manual-ui">Outer border only</span>.</li>
-      <li><strong><span class="manual-ui">Zebra striping</span>.</strong> Alternating pale bands on the rows. Rows you've colored alternate between a light and a dark shade of their own color instead.</li>
+      <li><strong><span class="manual-ui">Zebra striping</span>.</strong> Alternating pale bands on the rows. It's on by default. Rows you've colored alternate between a light and a dark shade of their own color instead.</li>
       <li><strong><span class="manual-ui">Shaded header row</span>.</strong> Fills the header row with a background, instead of a thin line under it.</li>
       <li><strong><span class="manual-ui">Accent color</span>.</strong> Tints the header shading, grid lines and title text. <span class="manual-ui">No color</span> keeps everything neutral gray and black.</li>
       <li><strong><span class="manual-ui">Session date format</span>.</strong> How the session date reads in the PDF title: <span class="manual-ui">MM/DD/YYYY</span>, <span class="manual-ui">Month D, YYYY</span>, <span class="manual-ui">YYYY-MM-DD</span> or <span class="manual-ui">DD/MM/YYYY</span>. Each choice shows an example date, and the line underneath shows today's date in the format you picked.</li>
