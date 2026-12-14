@@ -141,7 +141,7 @@
       <li><strong>Preset folders:</strong> in the <span class="manual-ui">Save channel preset</span> dialog, or in <span class="manual-ui">Manage presets</span>.</li>
     </ul>
     <p>In a folder picker, click <span class="manual-ui">+ New folder…</span>, type a name and click <span class="manual-ui">Add</span>. To put a folder inside another, click the <span class="manual-ui">+</span> on the parent folder's row instead. Folders can go as deep as you like.</p>
-    <p>In a Manage dialog, click <span class="manual-ui">+ New folder</span> under the folder list. Point at a folder there to show its three buttons: <span class="manual-ui">New Subfolder</span>, <span class="manual-ui">Rename</span> and <span class="manual-ui">Delete</span>.</p>
+    <p>In a Manage dialog, click <span class="manual-ui">+ New folder</span> in the toolbar to create a folder inside the folder you have open. To put a folder inside another, open the parent and click <span class="manual-ui">New subfolder…</span> in the preview column (see <a href="#managers">Manage studios, setups and presets</a>).</p>
     <div class="manual-aside">
       <span class="manual-aside-title">Tip</span>
       <p>A simple scheme works well: one setup folder per client or project, and one studio folder per building or city.</p>
@@ -154,28 +154,38 @@
       <li><span class="manual-ui">Manage setups</span>, on the home screen, for your saved setups.</li>
       <li><span class="manual-ui">Manage presets</span>, from <span class="manual-ui">Presets → Manage presets…</span> in the editor or <span class="manual-ui">Manage channel presets…</span> in <span class="manual-ui">Settings → General</span>.</li>
     </ul>
-    <p>Folders are on the left, with <span class="manual-ui">(No folder)</span> at the top for anything that isn't filed. Click a folder to see what's in it on the right. If you have a lot of folders, type in <span class="manual-ui">Search folders</span> to find one.</p>
+    <p>The dialog works like Finder's column view. Click a folder to open it in a column on its right. The first column holds the top level: folders, then the items that are not in a folder.</p>
+    <p>When there are more than five folders, a <span class="manual-ui">Search folders</span> box appears in the toolbar. Type part of a name to find a folder.</p>
     <figure class="manual-shot">
-      <img src="assets/manual/organize-manage-setups.png" alt="The Manage setups dialog: the folders (No folder), Client Sessions and Fall 2026 Recitals on the left. On the right, Select all and Deselect all buttons sit above the four saved setups: Singer-Songwriter Demo, Big Band Rhythm Section, Rock Night: Three-Band Showcase and Jazz Quartet Tracking. A Done button is at the bottom right." width="1600" height="1024" loading="lazy" />
+      <img src="assets/manual/organize-manage-setups.png" alt="The Manage setups dialog in its column view, with + New folder, Select all and Deselect all in the toolbar. The first column lists the folders Client Sessions and Fall 2026 Recitals, then under Setups: Singer-Songwriter Demo, Big Band Rhythm Section, Rock Night: Three-Band Showcase and Jazz Quartet Tracking. Client Sessions is open in the second column, showing Gospel Choir Session, which is selected, and Podcast: Behind the Mix, Ep. 12. The preview column shows Gospel Choir Session with its folder, session date 2026-11-21, engineer Sam Lee and artist Berklee Gospel Ensemble, and the buttons Duplicate…, Move to… and Delete…. The path bar at the bottom reads Setups, Client Sessions, Gospel Choir Session, beside a Done button." width="1600" height="1024" loading="lazy" />
     </figure>
-    <h3>Reordering and filing</h3>
+    <h3>Selecting</h3>
     <ul>
-      <li><strong>Reorder:</strong> drag an item by its handle (the dots beside its name). The home screen shows items in this order.</li>
-      <li><strong>File in a folder:</strong> drag an item onto a folder on the left. Drag it onto <span class="manual-ui">(No folder)</span> to take it out of every folder.</li>
-      <li><strong>Several at once:</strong> tick the checkboxes, or use <span class="manual-ui">Select all</span> and <span class="manual-ui">Deselect all</span>. Then drag any ticked item onto a folder and they all move together.</li>
+      <li><strong>One item:</strong> click it. The preview column shows its details.</li>
+      <li><strong>Several items:</strong> <kbd>⌘</kbd>-click adds or removes an item. <kbd>⇧</kbd>-click selects everything between it and the last item you clicked. Both work within one folder.</li>
+      <li><strong>Every item in a folder:</strong> click <span class="manual-ui">Select all</span> in the toolbar. <span class="manual-ui">Deselect all</span> clears the selection.</li>
     </ul>
-    <h3>Buttons on each item</h3>
+    <h3>The preview column</h3>
     <ul>
-      <li><span class="manual-ui">Delete</span>, on every item.</li>
-      <li><span class="manual-ui">Duplicate</span>, in <span class="manual-ui">Manage setups</span> only. <a href="manual-power-features.html#duplicating">Part 8</a> explains it.</li>
-      <li><span class="manual-ui">Edit</span>, in <span class="manual-ui">Manage presets</span> only, to change a preset's name and description.</li>
+      <li><strong>A setup</strong> shows its folder, session date, and engineer and artist when it has them. Buttons: <span class="manual-ui">Duplicate…</span>, <span class="manual-ui">Move to…</span> and <span class="manual-ui">Delete…</span>.</li>
+      <li><strong>A studio</strong> shows its folder and what deleting it also deletes. Buttons: <span class="manual-ui">Move to…</span> and <span class="manual-ui">Delete…</span>.</li>
+      <li><strong>A preset</strong> shows its folder. Buttons: <span class="manual-ui">Edit</span>, <span class="manual-ui">Move to…</span> and <span class="manual-ui">Delete…</span>.</li>
+      <li><strong>Several items</strong> show how many are selected. Buttons: <span class="manual-ui">Move to…</span> and <span class="manual-ui">Delete</span> with the count, such as <span class="manual-ui">Delete 3…</span>.</li>
+      <li><strong>An open folder</strong> with nothing selected shows its subfolder and item counts. Buttons: <span class="manual-ui">New subfolder…</span>, <span class="manual-ui">Rename…</span> and <span class="manual-ui">Delete folder…</span>.</li>
     </ul>
-    <p>Click <span class="manual-ui">Done</span> when you're finished. Moves and reorders take effect straight away.</p>
+    <h3>Filing and reordering</h3>
+    <ul>
+      <li><strong>File in a folder:</strong> drag an item by its grip, the handle beside its name, onto a folder. If the item is part of a selection, the whole selection moves.</li>
+      <li><strong>Take an item out of its folder:</strong> drag it onto the first column, the top level.</li>
+      <li><strong>Reorder:</strong> drag an item onto another item in the same folder. The home screen shows items in this order.</li>
+      <li><strong>Without dragging:</strong> click <span class="manual-ui">Move to…</span>, choose a folder or <span class="manual-ui">No folder</span>, and click <span class="manual-ui">Move</span>.</li>
+    </ul>
+    <p>The path bar at the bottom shows where you are. Click a part of it to go back up. Click <span class="manual-ui">Done</span> when you're finished. Moves and reorders take effect straight away.</p>
 
     <h2 id="deleting">Deleting things</h2>
     <p>Every delete asks you to confirm first and warns you: <span class="manual-ui">This can't be undone.</span> If you might want something back, export a copy first. <a href="manual-sharing.html">Part 12</a> shows how.</p>
     <h3>Several items at once</h3>
-    <p>Tick the items, then click <span class="manual-ui">Delete 3 selected</span> (the number matches how many you ticked).</p>
+    <p>Select the items, then click <span class="manual-ui">Delete 3…</span> in the preview column. The number matches how many you selected. The confirmation then asks you to click <span class="manual-ui">Delete 3</span>.</p>
     <h3>Deleting a studio</h3>
     <p>Deleting a studio also deletes every setup and gear list made from it. The confirmation says how many, for example <span class="manual-ui">This also deletes 3 setups and 1 template in this studio.</span> Check the count before you click <span class="manual-ui">Delete</span>.</p>
     <h3>Deleting a folder</h3>
